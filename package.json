@@ -2,6 +2,12 @@
   "name": "mswebapp",
   "private": true,
   "workspaces": ["client", "server"],
+  "overrides": {
+    "exceljs": {
+      "unzipper": "^0.12.5",
+      "uuid": "^11.1.1"
+    }
+  },
   "engines": {
     "node": ">=20"
   },

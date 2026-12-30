@@ -329,6 +329,7 @@ export function RequestPartsPage() {
     const created = (await res.json()) as { id: number };
     setCreatedTicketId(created.id);
     setCart({});
+    selectMo("");
     localStorage.removeItem(storageKey);
   }
 

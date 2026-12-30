@@ -276,7 +276,7 @@ export function RequestPartsPage() {
     }));
     setQtyDraft("1");
     setSelectedInventoryPartId("");
-    selectMo("");
+    setSelectedComponentPartId("");
   }
 
   function removeFromCart(cartKey: string) {
